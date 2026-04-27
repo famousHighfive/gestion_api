@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "FASSINOU Georgine Méchide Agossi",
+    "speciality": "Gynécologie",
+    "phone": "0154535408",
+    "available": true,
+    "createdAt": "2026-03-08T21:08:57.692Z"
+  },
+  {
+    "id": 2,
+    "name": "Dr Wase",
+    "speciality": "Médecine Générale",
+    "phone": "+330755442845",
+    "available": true,
+    "createdAt": "2026-03-09T11:36:59.454Z"
+  },
+  {
+    "id": 3,
+    "name": "Docteur Famous",
+    "speciality": "Médecine Générale",
+    "phone": "22962727065",
+    "available": true,
+    "createdAt": "2026-03-10T11:13:15.706Z"
+  }
+]

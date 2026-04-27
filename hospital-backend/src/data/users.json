@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@admin.com",
+    "password": "1234",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Doctor User",
+    "email": "doctor@doctor.com",
+    "password": "12345",
+    "role": "doctor"
+  },
+  {
+    "id": 3,
+    "name": "Receptionist User",
+    "email": "receptionist@receptionist.com",
+    "password": "123456",
+    "role": "receptioniste"
+  }
+]

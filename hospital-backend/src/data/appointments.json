@@ -1,0 +1,38 @@
+[
+  {
+    "id": 4,
+    "patientId": 1,
+    "doctorId": 2,
+    "date": "2026-03-18",
+    "time": "15:59",
+    "status": "Confirmé",
+    "createdAt": "2026-03-09T14:58:09.942Z"
+  },
+  {
+    "id": 5,
+    "patientId": 3,
+    "doctorId": 1,
+    "date": "2026-03-09",
+    "time": "16:00",
+    "status": "En attente",
+    "createdAt": "2026-03-09T14:59:29.393Z"
+  },
+  {
+    "id": 6,
+    "patientId": 3,
+    "doctorId": 1,
+    "date": "2026-03-09",
+    "time": "17:20",
+    "status": "Confirmé",
+    "createdAt": "2026-03-09T15:19:26.634Z"
+  },
+  {
+    "id": 7,
+    "patientId": 4,
+    "doctorId": 3,
+    "date": "2026-03-10",
+    "time": "13:14",
+    "status": "Confirmé",
+    "createdAt": "2026-03-10T11:13:49.195Z"
+  }
+]

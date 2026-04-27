@@ -1,0 +1,23 @@
+[
+  {
+    "id": 4,
+    "name": "Receptionniste Regis",
+    "phone": 225053255426,
+    "available": true,
+    "createdAt": "2026-03-09T12:24:28.828Z"
+  },
+  {
+    "id": 5,
+    "name": "Receptioniste Geraud",
+    "phone": 229627854515,
+    "available": true,
+    "createdAt": "2026-03-09T12:27:47.887Z"
+  },
+  {
+    "id": 6,
+    "name": "Bernice KOUGBLENOU",
+    "phone": 22969442749,
+    "available": true,
+    "createdAt": "2026-03-09T15:02:40.677Z"
+  }
+]
